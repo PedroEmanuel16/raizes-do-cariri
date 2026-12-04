@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel | Raízes do Cariri</title>
+<meta name="description" content="Tour pelas obras e histórias do Centro Mestre Noza, em Juazeiro do Norte.">
+<link rel="icon" href="img/icone.svg"><link rel="stylesheet" href="css/estilo.css"><meta name="robots" content="noindex">
+</head>
+<body>
+<header class="topo"><div class="miolo"><a class="marca" href="index.html">Raízes do Cariri</a><nav aria-label="Painel"><a href="admin.html">Painel</a><a href="plaquetas.html">Plaquetas</a></nav></div></header>
+<main class="miolo painel">
+<section id="login" hidden><h1>Entrar no painel</h1><form id="f-login"><label>E-mail<input name="email" type="email" autocomplete="username" required></label><label>Senha<input name="senha" type="password" autocomplete="current-password" required></label><button>Entrar</button></form></section>
+<section id="negado" hidden><h1>Conta sem acesso</h1><p>Esta conta existe, mas ainda não foi liberada. Peça a quem cuida do sistema para incluí-la na tabela admins.</p><button class="sair">Sair</button></section>
+<section id="lista" hidden><h1>Obras</h1><div class="acoes"><button id="nova">Nova obra</button><button id="b-textos" class="claro">Textos e contatos</button><a class="botao claro" href="plaquetas.html">Plaquetas</a><button class="claro sair" id="sair">Sair</button></div><div id="obras"></div></section>
+<section id="edicao" hidden><h1 id="t-edicao">Nova obra</h1><form id="f-obra">
+<label>Título<input name="titulo" maxlength="120" required></label><label>Artesão<input name="artesao" maxlength="120"></label>
+<label>Material<input name="material" maxlength="120"></label><label>Ano<input name="ano" maxlength="40"></label><label>Onde fica no Centro<input name="local" maxlength="120"></label>
+<label>Resumo<small>Duas ou três frases. É o que o visitante lê primeiro.</small><textarea name="resumo" rows="3" maxlength="400"></textarea></label>
+<label>História completa<textarea name="historia" rows="8" maxlength="10000"></textarea></label>
+<label>Frase da plaqueta<small>Curta, até 90 letras.</small><input name="frase" maxlength="90"></label>
+<label>Foto<input name="arquivo" type="file" accept="image/jpeg,image/png,image/webp"></label><img id="previa" class="previa" alt="Foto atual" hidden>
+<label class="marcar"><input name="publicada" type="checkbox">Publicar: visitantes podem ver</label>
+<label class="marcar"><input name="exemplo" type="checkbox">É só um exemplo: não imprimir plaqueta</label>
+<div class="acoes"><button>Salvar obra</button><button type="button" class="claro voltar">Cancelar</button></div></form></section>
+<section id="textos" hidden><h1>Textos e contatos</h1><form id="f-textos">
+<label>História<textarea name="historia" rows="6" maxlength="10000"></textarea></label><label>Artesanato<textarea name="artesanato" rows="6" maxlength="10000"></textarea></label><label>Guia do visitante<textarea name="guia" rows="5" maxlength="10000"></textarea></label>
+<label>Endereço<input name="endereco"></label><label>Horário de funcionamento<input name="horario"></label><label>WhatsApp<small>Com DDD, só números. Exemplo: 88999990000</small><input name="whatsapp" inputmode="tel"></label><label>E-mail<input name="email" type="email"></label><label>Instagram<small>Só o nome, sem @</small><input name="instagram"></label>
+<div class="acoes"><button>Salvar textos</button><button type="button" class="claro voltar">Cancelar</button></div></form></section>
+<p id="msg" class="msg" role="status"></p>
+</main>
+<dialog id="d-apagar"><h2>Apagar obra?</h2><p id="t-apagar"></p><p>O QR Code desta obra vai parar de funcionar. Não dá para desfazer.</p><div class="acoes"><button id="confirma">Apagar obra</button><button id="desiste" class="claro">Cancelar</button></div></dialog>
+<dialog id="d-qr"><h2 id="t-qr"></h2><div class="qr" id="qr"></div><p id="link-qr"></p><p id="aviso-qr" class="msg erro"></p><div class="acoes"><button id="png">Baixar PNG</button><button id="svg">Baixar SVG</button><button id="fecha-qr" class="claro">Fechar</button></div></dialog>
+<script src="js/lib/supabase.js"></script><script src="js/lib/qrcode.js"></script><script type="module" src="js/admin.js"></script>
+</body>
+</html>

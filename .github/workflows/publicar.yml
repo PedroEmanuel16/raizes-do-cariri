@@ -1,0 +1,29 @@
+name: Publicar site e copiar dados
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "17 9 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: publicar, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.site.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Copiar dados (se falhar, mantém a cópia anterior)
+        continue-on-error: true
+        run: python3 scripts/copia.py
+      - name: Guardar cópia
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet || { git commit -m "Atualiza copia das obras" && git pull --rebase && git push; }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+      - id: site
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,47 @@
+[
+ {
+  "codigo": "exemplo-passaro",
+  "titulo": "Exemplo: o pássaro",
+  "artesao": "Nome do artesão",
+  "material": "Madeira",
+  "local": "Sala 1",
+  "resumo": "Texto de exemplo. Escreva aqui, em duas ou três frases, o que o visitante está vendo.",
+  "historia": "Este é um texto de exemplo. Conte como a obra foi feita e o que ela representa.",
+  "frase": "Que história este pássaro conta?",
+  "foto": "img/passaro.svg",
+  "id": "exemplo-passaro",
+  "ano": "",
+  "publicada": true,
+  "exemplo": true
+ },
+ {
+  "codigo": "exemplo-mandacaru",
+  "titulo": "Exemplo: o mandacaru",
+  "artesao": "Nome do artesão",
+  "material": "Madeira",
+  "local": "Sala 1",
+  "resumo": "Texto de exemplo. Um bom resumo cabe na tela do celular.",
+  "historia": "Este é um texto de exemplo. Troque pelo relato do próprio artesão.",
+  "frase": "Escaneie e conheça esta obra!",
+  "foto": "img/mandacaru.svg",
+  "id": "exemplo-mandacaru",
+  "ano": "",
+  "publicada": true,
+  "exemplo": true
+ },
+ {
+  "codigo": "exemplo-casa",
+  "titulo": "Exemplo: a casa",
+  "artesao": "Nome do artesão",
+  "material": "Madeira",
+  "local": "Sala 2",
+  "resumo": "Texto de exemplo. Diga quem fez, com que material e por quê.",
+  "historia": "Este é um texto de exemplo. Use frases curtas e dados confirmados pelo Centro.",
+  "frase": "Quem morava nesta casa?",
+  "foto": "img/casa.svg",
+  "id": "exemplo-casa",
+  "ano": "",
+  "publicada": true,
+  "exemplo": true
+ }
+]

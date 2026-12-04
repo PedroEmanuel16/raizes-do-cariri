@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plaquetas | Raízes do Cariri</title>
+<meta name="description" content="Tour pelas obras e histórias do Centro Mestre Noza, em Juazeiro do Norte.">
+<link rel="icon" href="img/icone.svg"><link rel="stylesheet" href="css/estilo.css"><link rel="stylesheet" href="css/plaquetas.css"><meta name="robots" content="noindex">
+</head>
+<body>
+<header class="topo"><div class="miolo"><a class="marca" href="index.html">Raízes do Cariri</a><nav aria-label="Painel"><a href="admin.html">Painel</a><a href="plaquetas.html">Plaquetas</a></nav></div></header>
+<main><section class="miolo painel nao-imprimir"><h1>Plaquetas</h1><p>Cada folha A4 tem 4 plaquetas de 9 × 13 cm. Na impressão, use escala 100% e sem margens. Teste uma no papel antes de mandar fazer as outras.</p><p id="aviso" class="msg erro" role="status"></p><h2>Obras</h2><div class="acoes"><button id="todas" class="claro" type="button">Marcar todas</button><button id="nenhuma" class="claro" type="button">Desmarcar todas</button></div><div class="escolhas" id="escolhas">Carregando obras…</div><h2>Placas gerais</h2><p>Elas abrem a página inicial do tour.</p><label class="busca">Quantidade<input id="gerais" type="number" min="0" max="50" value="1"></label><label class="busca">Frase<input id="frase" maxlength="90" value="Está perdido? Escaneie aqui e conheça um resumo da nossa história!"></label><p id="total"></p><button id="imprimir">Imprimir ou salvar PDF</button></section><div class="rolagem" id="folhas"></div></main>
+<script src="js/lib/qrcode.js"></script><script type="module" src="js/plaquetas.js"></script>
+</body>
+</html>

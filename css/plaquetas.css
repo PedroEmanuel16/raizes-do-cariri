@@ -1,0 +1,14 @@
+/* Plaqueta de 90 x 130 mm, 4 por folha A4 */
+.folha{width:210mm;height:296mm;padding:13mm 12mm;display:grid;grid-template-columns:90mm 90mm;grid-auto-rows:130mm;gap:6mm;background:#fff;margin:1rem auto;outline:1px solid #999;overflow:hidden}
+.rolagem{overflow-x:auto}
+.placa{position:relative;width:90mm;height:130mm;border:1.2mm solid #17130f;padding:5mm;text-align:center;display:flex;flex-direction:column;align-items:center;color:#17130f;background:#fff;overflow:hidden}
+.placa .frase{font:400 15pt/1.15 Bevan,serif;margin:0;height:27mm;display:flex;align-items:center;max-width:none}
+.placa .frase.longa{font-size:12pt}
+.placa .codigo svg{width:62mm;height:62mm;display:block}
+.placa .nome{font:700 11pt/1.2 Atkinson,sans-serif;margin:1mm 0;max-height:11mm;overflow:hidden}
+.placa .marca-p{margin:auto 0 0;font:9pt/1.3 Atkinson,sans-serif}
+.placa.bloqueada .codigo{opacity:.12}
+.placa.bloqueada::after{content:"EXEMPLO: NÃO INSTALAR";position:absolute;top:58mm;left:0;right:0;background:#a63d1f;color:#fff;font:700 13pt Atkinson,sans-serif;padding:2mm;transform:rotate(-12deg)}
+.escolhas{display:grid;gap:.4rem;margin:1rem 0}
+@page{size:A4;margin:0}
+@media print{.nao-imprimir,.aviso-demo,.topo{display:none!important}body{background:#fff}.rolagem{overflow:visible}.folha{margin:0;outline:0;break-after:page}.folha:last-child{break-after:auto}.folha:has(.bloqueada){display:none}}
