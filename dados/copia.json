@@ -1,4 +1,22 @@
 {
- "obras": [],
+ "obras": [
+  {
+   "id": "c6142ee2-68f5-4393-9f89-51378a920913",
+   "codigo": "agc63wm5",
+   "titulo": "Mestre noza",
+   "artesao": "Xxx",
+   "material": "Madeira",
+   "ano": "2026",
+   "local": "Juazeiro do Norte",
+   "resumo": "Obra perfeita",
+   "historia": "Muitos anos de desenvolvimento",
+   "frase": "Teste que code",
+   "foto": "dados/fotos/1796415306853-gvazwxzn.jpg",
+   "publicada": true,
+   "exemplo": true,
+   "criada_em": "2026-12-04T20:15:08.508526+00:00",
+   "atualizada_em": "2026-12-04T20:15:24.336188+00:00"
+  }
+ ],
  "config": {}
 }
